@@ -1,0 +1,11 @@
+[project]
+name = "twin-backend"
+version = "0.1.0"
+description = "Minimal FastAPI + Pydantic AI service instrumented with Logfire"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "pydantic-ai",
+    "logfire[fastapi,pydantic-ai]",
+]
