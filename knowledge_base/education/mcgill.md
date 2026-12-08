@@ -1,6 +1,7 @@
 ---
 document_type: education_history
 category: international_exchange
+scope: academic
 institution: McGill University
 topic: exchange_programme
 programme: Exchange Programme
@@ -20,7 +21,7 @@ Dylan participated in an exchange programme at McGill University in Montreal, Ca
 
 The exchange provided an opportunity to study additional subjects in data science, business analytics, statistics, and machine learning.
 
-First time he was outside of Asia
+This is actually my first time outside of Asia, so pretty fun experience of me, I got to see Banff too
 
 ## Programme Details
 

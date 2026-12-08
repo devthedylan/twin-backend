@@ -1,6 +1,7 @@
 ---
 document_type: personal_interest
 category: food_and_drink
+scope: personal
 topic: coffee_preferences
 tags:
   - coffee

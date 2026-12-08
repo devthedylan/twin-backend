@@ -1,6 +1,7 @@
 ---
 document_type: personal_interest
 category: entertainment
+scope: personal
 topic: movies
 tags:
   - movies

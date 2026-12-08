@@ -1,5 +1,7 @@
 ---
 document_type: work_experience
+category: full_time
+scope: professional
 company: uHey Limited
 role: Product Manager & Engineer
 dates: 2025 - 2026

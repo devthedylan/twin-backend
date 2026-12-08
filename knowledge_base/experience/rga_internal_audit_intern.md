@@ -1,5 +1,7 @@
 ---
 document_type: work_experience
+category: internships
+scope: professional
 company: Reinsurance Group of America
 role: Internal Audit Intern
 dates: 2023

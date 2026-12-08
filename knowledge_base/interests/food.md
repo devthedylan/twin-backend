@@ -1,6 +1,7 @@
 ---
 document_type: personal_interest
-category: food
+category: food_and_drink
+scope: personal
 topic: cuisine_preferences
 tags:
   - food
@@ -18,4 +19,11 @@ Dylan generally enjoys Asian cuisine, especially:
 - Chinese
 - Vietnamese
 
-He has a broad interest in Asian food rather than restricting himself to one particular cuisine.
+I don't really dislike any cuisine now and mostly open to try eating anything
+
+I really love spicy and haven't found anyone that could rival me if you can lets rumble haha?
+
+Favorite spicy food is Indonesian fried chicken / duck with sambal bawang (indonesian savory chili paste fried and grounded with chunky condiment)
+
+
+

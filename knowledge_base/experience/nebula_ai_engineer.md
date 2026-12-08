@@ -1,5 +1,7 @@
 ---
 document_type: work_experience
+category: full_time
+scope: professional
 company: Nebula Group Limited
 role: AI Engineer
 dates: Present

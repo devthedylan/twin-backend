@@ -1,6 +1,7 @@
 ---
 document_type: personal_background
 category: languages
+scope: personal
 topic: language_abilities
 tags:
   - languages

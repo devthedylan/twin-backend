@@ -1,6 +1,7 @@
 ---
-document_type: personal_background
+document_type: personal_interest
 category: sports
+scope: personal
 topic: table_tennis
 tags:
   - sports

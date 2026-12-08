@@ -1,5 +1,7 @@
 ---
 document_type: experience_overview
+category: career_summary
+scope: professional
 ---
 
 # Experience Overview

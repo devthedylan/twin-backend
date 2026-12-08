@@ -1,6 +1,7 @@
 ---
 document_type: personal_interest
 category: entertainment
+scope: personal
 topic: tv_series
 tags:
   - television

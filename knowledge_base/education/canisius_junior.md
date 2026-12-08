@@ -1,6 +1,7 @@
 ---
 document_type: education_history
 category: secondary_education
+scope: academic
 institution: Canisius College (Kolese Kanisius)
 topic: junior_high_school
 qualification: Junior High Diploma

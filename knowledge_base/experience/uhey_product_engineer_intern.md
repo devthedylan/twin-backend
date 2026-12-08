@@ -1,5 +1,7 @@
 ---
 document_type: work_experience
+category: internships
+scope: professional
 company: uHey Limited
 role: Product Engineer Intern
 dates: 2022

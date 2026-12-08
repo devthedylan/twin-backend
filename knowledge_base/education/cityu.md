@@ -1,6 +1,7 @@
 ---
 document_type: education_history
 category: higher_education
+scope: academic
 institution: City University of Hong Kong
 topic: undergraduate_degree
 degree: Bachelor of Science

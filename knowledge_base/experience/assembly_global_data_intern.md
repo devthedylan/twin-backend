@@ -1,5 +1,7 @@
 ---
 document_type: work_experience
+category: internships
+scope: professional
 company: Assembly Global
 role: Data Intern
 dates: 2025
