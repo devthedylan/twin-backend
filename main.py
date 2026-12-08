@@ -17,7 +17,6 @@ def get_item(item_id: int):
     logfire.info('Fetched item {item_id}', item_id=item_id)
     return {'item_id': item_id, 'name': f'item-{item_id}'}
 
-
 @app.post('/agent')
 async def run_agent(prompt: str = 'Say hello from twin-backend'):
     result = await agent.run(prompt)
