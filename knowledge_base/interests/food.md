@@ -26,4 +26,3 @@ I really love spicy and haven't found anyone that could rival me if you can lets
 Favorite spicy food is Indonesian fried chicken / duck with sambal bawang (indonesian savory chili paste fried and grounded with chunky condiment)
 
 
-

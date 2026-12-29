@@ -6,6 +6,10 @@ requires-python = ">=3.12"
 dependencies = [
     "fastapi",
     "uvicorn",
-    "pydantic-ai",
-    "logfire[fastapi,pydantic-ai]",
+    "pydantic-ai-slim[openrouter]",
+    "logfire[fastapi]",
 ]
+
+[tool.uv.sources]
+pydantic-ai-slim = { git = "https://github.com/pydantic/pydantic-ai.git", rev = "bcc80379c9a1e1f742f63542c0429fdeeb9963cf", subdirectory = "pydantic_ai_slim" }
+pydantic-graph = { git = "https://github.com/pydantic/pydantic-ai.git", rev = "bcc80379c9a1e1f742f63542c0429fdeeb9963cf", subdirectory = "pydantic_graph" }

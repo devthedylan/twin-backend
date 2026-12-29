@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Dylan's Digital Twin</title>
+    <link rel="stylesheet" href="/static/styles.css">
+    <script src="/static/app.js" defer></script>
+  </head>
+  <body>
+    <main class="app">
+      <header class="chat-header">
+        <div class="avatar" aria-hidden="true">D</div>
+        <div>
+          <h1>Dylan's Digital Twin</h1>
+          <p>Ask about work, music, coffee, and more.</p>
+        </div>
+      </header>
+
+      <div class="chat-layout">
+        <aside class="history-panel" aria-label="Chat history">
+          <div class="history-heading">
+            <h2>Chats</h2>
+            <button id="new-chat-button" class="new-chat-button" type="button">New chat</button>
+          </div>
+          <div id="conversation-list" class="conversation-list"></div>
+        </aside>
+
+        <section class="chat-panel" aria-label="Chat with Dylan's digital twin">
+          <div id="messages" class="messages" role="log" aria-live="polite"></div>
+
+          <form id="chat-form" class="composer">
+            <label class="sr-only" for="message-input">Message</label>
+            <textarea
+              id="message-input"
+              name="message"
+              rows="1"
+              placeholder="Ask Dylan something..."
+              required
+            ></textarea>
+            <button id="send-button" type="submit">Send</button>
+          </form>
+          <p class="hint">The twin uses earlier messages from this chat · Chats are saved in this browser · Enter to send · Shift + Enter for a new line.</p>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>
